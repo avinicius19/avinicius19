@@ -16,6 +16,7 @@ Em evolução constante para atuar como <strong>desenvolvedor Full Stack</strong
   <img height="45" src="https://skillicons.dev/icons?i=react" />
   <img height="45" src="https://skillicons.dev/icons?i=nodejs" />
   <img height="45" src="https://skillicons.dev/icons?i=git" />
+  <img height="45" src="https://skillicons.dev/icons?i=typescript" />
 </div>
 
 ---
