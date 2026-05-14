@@ -34,28 +34,6 @@ Minha trajetória une tecnologia com visão estratégica de negócios, buscando 
 
 ---
 
-# 📁 Projetos em destaque
-
-### ✂️ Site Barbearia
-Landing page desenvolvida para simular o site de uma barbearia moderna, com foco em apresentação de serviços, experiência do usuário e responsividade.
-
-**Tecnologias:**  
-React • JavaScript • CSS • Componentização
-
-🔗 https://barber-prime-landing.vercel.app/
-
----
-
-### 📊 Habit Tracker
-Aplicação para registro e acompanhamento de hábitos diários, permitindo visualizar progresso e manter consistência nas rotinas.
-
-**Tecnologias:**  
-React • JavaScript • Gerenciamento de estado • Renderização dinâmica
-
-🔗 https://habit-tracker-black-six.vercel.app/
-
----
-
 # 📫 Onde me encontrar
 
 <div align="center">
