@@ -1,59 +1,34 @@
-<h1 align="center">Antonio Costa • Desenvolvedor Front-end</h1>
+# Antonio Vinicius
 
-<p align="center">
-Desenvolvedor focado em <strong>JavaScript e React</strong>, criando interfaces modernas e funcionais.  
-Em evolução constante para atuar como <strong>desenvolvedor Full Stack</strong>, construindo projetos práticos e aplicando boas práticas de desenvolvimento.
-</p>
+**Full Stack Developer | Freelancer | Data & Automation**
 
----
+Desenvolvo sistemas, APIs e automações.
 
-# 🚀 Tecnologias
+## Sobre mim
 
-<div align="center">
-  <img height="45" src="https://skillicons.dev/icons?i=html" />
-  <img height="45" src="https://skillicons.dev/icons?i=css" />
-  <img height="45" src="https://skillicons.dev/icons?i=javascript" />
-  <img height="45" src="https://skillicons.dev/icons?i=react" />
-  <img height="45" src="https://skillicons.dev/icons?i=nodejs" />
-  <img height="45" src="https://skillicons.dev/icons?i=git" />
-  <img height="45" src="https://skillicons.dev/icons?i=typescript" />
-</div>
+Sou formado em **Análise e Desenvolvimento de Sistemas** e **Administração**. Tenho experiência profissional em tecnologia, dados e desenvolvimento de sistemas.
 
----
+Estou disponível para **projetos freelance** e **novas oportunidades profissionais**.
 
-# 📌 Sobre mim
+## Tecnologias
 
-- 🎓 Formado em **Análise e Desenvolvimento de Sistemas**
-- 🎓 Formado em **Administração**
-- 💻 Foco atual em **React, JavaScript e desenvolvimento de interfaces**
-- ⚙️ Estudando **Node.js** para evolução como **Full Stack**
-- 📚 Atualmente trabalhando como Analista Financeiro
-- 📚 Aprendizado baseado em **projetos reais e prática constante**
+### Frontend
 
-Minha trajetória une tecnologia com visão estratégica de negócios, buscando desenvolver soluções digitais eficientes e bem estruturadas.
+<img src="https://skillicons.dev/icons?i=js,react,html,css,tailwind" alt="JavaScript, React, HTML, CSS e Tailwind CSS" height="40">
 
----
+### Backend
 
-# 📫 Onde me encontrar
+<img src="https://skillicons.dev/icons?i=nodejs,express,python" alt="Node.js, Express e Python" height="40">
 
-<div align="center">
+### Bancos de dados
 
-<a href="https://github.com/avincicius19">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
-</a>
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="40"> <img src="./assets/mariadb.svg" alt="MariaDB" height="40" width="40">
 
-<a href="https://www.linkedin.com/in/antonio-costa-3bab83319/">
-<img src="https://img.shields.io/badge/LinkedIn-Antonio%20Costa-0A66C2?style=for-the-badge&logo=linkedin">
-</a>
+### Ferramentas
 
-<a href="mailto:anvinicius567@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub e VS Code" height="40">
 
-</div>
+## Contato
 
----
-
-<p align="center">
-💡 Sempre evoluindo como desenvolvedor, um commit de cada vez.
-</p>
+<a href="https://www.linkedin.com/in/antonio-costa-3bab83319/"><img src="https://img.shields.io/badge/LinkedIn-334155?style=flat" alt="LinkedIn" height="22"></a>
+<a href="mailto:anvinicius567@gmail.com"><img src="https://img.shields.io/badge/E--mail-334155?style=flat" alt="E-mail" height="22"></a>
